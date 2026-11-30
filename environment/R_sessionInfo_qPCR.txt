@@ -1,0 +1,64 @@
+HUVEC TCF4 KD qPCR (PCR/TCF4_KD_qPCR_ddCq.R): check by re-running the script, 2026-10-04
+Run on a temporary copy (the original figures and results_supp_S7 were not overwritten). Rscript = /usr/local/bin/Rscript (Homebrew)
+The three output CSV files (technical_replicate_QC, ddCq_perSample, group_summary_stats) are byte-identical to the existing files in reconstruction/results_supp_S7/ (2025-08-22)
+
+Standards / NC with a detectable Cq: 0 (expected 0 -> use of 2^-ddCq is appropriate)
+Technical duplicates: max Cq range = 0.278 cycles (24 samples x 2 targets)
+  Plate  Group   Assay n mean_dCq mean_fold  sd_fold sem_fold knockdown_pct
+1     K siCtrl  siCtrl 4  -3.8981   1.00208 0.072783 0.036391       -0.2082
+2     K    KD1 s533401 4  -1.5955   0.20376 0.024331 0.012165       79.6238
+3     K    KD2 s533402 4  -0.2160   0.07810 0.006547 0.003274       92.1899
+4     L siCtrl  siCtrl 4  -3.6776   1.00137 0.060655 0.030327       -0.1367
+5     L    KD1 s533401 4  -1.5576   0.23018 0.009218 0.004609       76.9820
+6     L    KD2 s533402 4  -0.2382   0.09277 0.011867 0.005933       90.7232
+  Plate     contrast estimate    fold t_value p_dunnett   anova_p
+1     K KD1 - siCtrl    2.303 0.20270   24.17 3.233e-09 9.084e-11
+2     K KD2 - siCtrl    3.682 0.07790   38.64 4.914e-11 9.084e-11
+3     L KD1 - siCtrl    2.120 0.23004   23.98 3.469e-09 8.681e-11
+4     L KD2 - siCtrl    3.439 0.09218   38.90 4.637e-11 8.681e-11
+Saved: /path/to/workdir/qpcr_rerun_20261004/out/fig/Supp_S7_A_KD_efficiency.pdf (3.00 x 2.50 in / 76 x 64 mm, 0.05 MB)
+Saved: /path/to/workdir/qpcr_rerun_20261004/out/fig/_qc/Supp_S7_A_KD_efficiency_plateL.pdf (3.00 x 2.50 in / 76 x 64 mm, 0.05 MB)
+
+--- numbers for the Supp Fig S7 legend (plate K = sequenced samples) ---
+  siCtrl (siCtrl): fold = 1.002 +/- 0.036 (SEM), knockdown = -0.2%
+  KD1    (s533401): fold = 0.204 +/- 0.012 (SEM), knockdown = 79.6%, Dunnett P = 3.23e-09
+  KD2    (s533402): fold = 0.078 +/- 0.003 (SEM), knockdown = 92.2%, Dunnett P = 4.91e-11
+  one-way ANOVA on dCq: P = 9.08e-11
+
+Done.
+
+==== sessionInfo ====
+R version 4.4.1 (2024-06-14)
+Platform: x86_64-apple-darwin23.4.0
+Running under: macOS 26.1
+
+Matrix products: default
+BLAS:   /usr/local/Cellar/openblas/0.3.28/lib/libopenblasp-r0.3.28.dylib 
+LAPACK: /usr/local/Cellar/r/4.4.1/lib/R/lib/libRlapack.dylib;  LAPACK version 3.12.0
+
+locale:
+[1] C.UTF-8/C.UTF-8/C.UTF-8/C/C.UTF-8/C.UTF-8
+
+time zone: Asia/Tokyo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] ggplot2_4.0.0   readr_2.1.5     tidyr_1.3.1     dplyr_1.2.0    
+[5] multcomp_1.4-26 TH.data_1.1-2   MASS_7.3-61     survival_3.7-0 
+[9] mvtnorm_1.3-1  
+
+loaded via a namespace (and not attached):
+ [1] bit_4.5.0          Matrix_1.7-0       gtable_0.3.6       crayon_1.5.3      
+ [5] compiler_4.4.1     tidyselect_1.2.1   parallel_4.4.1     splines_4.4.1     
+ [9] scales_1.4.0       lattice_0.22-6     R6_2.5.1           labeling_0.4.3    
+[13] generics_0.1.3     tibble_3.2.1       pillar_1.9.0       RColorBrewer_1.1-3
+[17] tzdb_0.5.0         rlang_1.1.7        utf8_1.2.4         S7_0.2.0          
+[21] bit64_4.5.2        cli_3.6.5          withr_3.0.1        magrittr_2.0.3    
+[25] grid_4.4.1         vroom_1.6.5        hms_1.1.3          sandwich_3.1-1    
+[29] lifecycle_1.0.5    vctrs_0.7.2        glue_1.8.0         farver_2.1.2      
+[33] codetools_0.2-20   zoo_1.8-12         fansi_1.0.6        purrr_1.0.2       
+[37] tools_4.4.1        pkgconfig_2.0.3   
+multcomp 1.4.26 

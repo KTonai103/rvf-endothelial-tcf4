@@ -1,0 +1,12 @@
+*.h5ad
+*.h5
+*.loom
+*.fastq.gz
+*.bam
+*.cloupe
+*.pkl
+*.xlsx
+data/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/

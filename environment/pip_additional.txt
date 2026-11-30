@@ -1,0 +1,9 @@
+# Package versions used by three steps that are not in environment/scrna-main-2026Feb.yml (see README, Environments).
+# Install them into a copy of scrna-main-2026Feb, so that the main environment keeps PyDESeq2 0.5.2 and gseapy 1.1.12:
+#   conda create -n scrna-extra --clone scrna-main-2026Feb
+#   conda activate scrna-extra
+#   pip install -r environment/pip_additional.txt
+decoupler==2.1.1    # 03_downstream/Nb12_CellType_Screening.py: pseudobulk aggregation (dc.pp.pseudobulk, dc.pp.filter_by_expr)
+pydeseq2==0.5.4     # 03_downstream/Nb12_CellType_Screening.py: per-cell-type DE
+celltypist==1.7.1   # 01_qc_integration/Nb03_CellType_Annotation.ipynb: loads a reference model for inspection only
+gseapy==1.2.1       # GO:BP over-representation of the TCF4(+) regulon (Figure 3C; gseapy.enrich, run separately, see README)

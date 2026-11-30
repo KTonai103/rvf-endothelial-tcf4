@@ -1,0 +1,349 @@
+{
+  "page_width_in": 7.0,
+  "font_pt": 8.0,
+  "panels": [
+    {
+      "fig": "Figure1",
+      "letter": "A",
+      "panel": "Fig1/Fig1_A_schematic.pdf",
+      "target_w": 6.611111111111111,
+      "target_h": 2.1,
+      "fitted_scale": 1.0,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "B",
+      "panel": "Fig1/Fig1_B_UMAP_PAB.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.438888888888889,
+      "fitted_scale": 1.000000014728561,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "B",
+      "panel": "Fig1/Fig1_B_UMAP_TAC.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.438888888888889,
+      "fitted_scale": 1.000000014728561,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "B",
+      "panel": "Fig1/Fig1_B_UMAP_Human.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.438888888888889,
+      "fitted_scale": 1.000000014728561,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "B leg",
+      "panel": "Fig1/Fig1_BC_shared_legend.pdf",
+      "target_w": 6.611111111111111,
+      "target_h": 0.4,
+      "fitted_scale": 1.0,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "C",
+      "panel": "Fig1/Fig1_C_composition.pdf",
+      "target_w": 2.1722222222222225,
+      "target_h": 1.7999999999999998,
+      "fitted_scale": 0.9999999529049745,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "D",
+      "panel": "Fig1/Fig1_D_EC_subtype.pdf",
+      "target_w": 2.1722222222222225,
+      "target_h": 1.7999999999999998,
+      "fitted_scale": 0.9999999529049745,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "E",
+      "panel": "Fig1/Fig1_E_DEG_bar.pdf",
+      "target_w": 2.0444444444444447,
+      "target_h": 1.7999999999999998,
+      "fitted_scale": 0.9999999529049745,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "F",
+      "panel": "Fig1/Fig1_F_pi1_Human.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.75,
+      "fitted_scale": 1.0,
+      "orig_font": 7.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "F",
+      "panel": "Fig1/Fig1_F_pi1_PAB.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.75,
+      "fitted_scale": 1.0,
+      "orig_font": 7.0,
+      "px": null
+    },
+    {
+      "fig": "Figure1",
+      "letter": "F",
+      "panel": "Fig1/Fig1_F_pi1_TAC.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.75,
+      "fitted_scale": 1.0,
+      "orig_font": 7.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "A",
+      "panel": "Fig2/Fig2_A_funnel.pdf",
+      "target_w": 2.21,
+      "target_h": 2.7,
+      "fitted_scale": 1.0000000306863541,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "B",
+      "panel": "Fig2/Fig2_B_AUCell_PAB_TAC.pdf",
+      "target_w": 4.29,
+      "target_h": 2.7,
+      "fitted_scale": 0.999999984191879,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "C",
+      "panel": "Fig2/Fig2_C_AUCell_Human.pdf",
+      "target_w": 1.6900000000000002,
+      "target_h": 2.55,
+      "fitted_scale": 0.9999999667564519,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "D",
+      "panel": "Fig2/Fig2_D_expression_PAB.pdf",
+      "target_w": 1.5292592592592593,
+      "target_h": 2.55,
+      "fitted_scale": 0.9999999667564519,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "D",
+      "panel": "Fig2/Fig2_D_expression_TAC.pdf",
+      "target_w": 1.5292592592592593,
+      "target_h": 2.55,
+      "fitted_scale": 0.9999999667564519,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "D",
+      "panel": "Fig2/Fig2_D_expression_Human.pdf",
+      "target_w": 1.5292592592592593,
+      "target_h": 2.55,
+      "fitted_scale": 0.9999999667564519,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "E",
+      "panel": "Fig2/Fig2_E_patient_AUCell.pdf",
+      "target_w": 1.9500000000000002,
+      "target_h": 2.55,
+      "fitted_scale": 0.9999999667564521,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure2",
+      "letter": "F",
+      "panel": "Fig2/Fig2_F.pdf",
+      "target_w": 4.55,
+      "target_h": 2.55,
+      "fitted_scale": 0.9999999667564521,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "A",
+      "panel": "Fig3/Fig3_A_schematic.pdf",
+      "target_w": 2.99,
+      "target_h": 2.2,
+      "fitted_scale": 1.0000000056703044,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "B",
+      "panel": "Fig3/Fig3_B_GSEA_TCF4regulon.pdf",
+      "target_w": 3.5100000000000002,
+      "target_h": 2.2,
+      "fitted_scale": 0.9999999951697407,
+      "orig_font": 7.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "C",
+      "panel": "Fig3/Fig3_C_regulon_ORA.pdf",
+      "target_w": 6.611111111111111,
+      "target_h": 1.8500000000000003,
+      "fitted_scale": 1.0,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "D",
+      "panel": "Fig3/Fig3_D_convergence_NES.pdf",
+      "target_w": 4.03,
+      "target_h": 1.8500000000000003,
+      "fitted_scale": 0.9999999873790002,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "E",
+      "panel": "Fig3/Fig3_E_venn_causalcore.pdf",
+      "target_w": 2.47,
+      "target_h": 1.8500000000000003,
+      "fitted_scale": 1.0000000205921582,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "F",
+      "panel": "Fig3/Fig3_F_module_PAB.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.7,
+      "fitted_scale": 0.999999987533669,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "F",
+      "panel": "Fig3/Fig3_F_module_TAC.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.7,
+      "fitted_scale": 0.999999987533669,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure3",
+      "letter": "F",
+      "panel": "Fig3/Fig3_F_module_Human.pdf",
+      "target_w": 2.1296296296296298,
+      "target_h": 1.7,
+      "fitted_scale": 0.999999987533669,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "A",
+      "panel": "Fig4/Fig4_A_qPCR_CD31.pdf",
+      "target_w": 3.25,
+      "target_h": 2.4,
+      "fitted_scale": 0.9999999823393647,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "B",
+      "panel": "Fig4/Fig4_B_mouseIF_images.pdf",
+      "target_w": 1.5694444444444444,
+      "target_h": 2.4,
+      "fitted_scale": 0.9999999823393647,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "B",
+      "panel": "Fig4/Fig4_B_mouseIF_quant.pdf",
+      "target_w": 1.5694444444444444,
+      "target_h": 2.4,
+      "fitted_scale": 0.9999999823393647,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "C",
+      "panel": "Fig4/Fig4_C_humanIF_images.pdf",
+      "target_w": 1.5694444444444444,
+      "target_h": 2.4,
+      "fitted_scale": 0.9999999823393647,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "C",
+      "panel": "Fig4/Fig4_C_humanIF_quant.pdf",
+      "target_w": 1.5694444444444444,
+      "target_h": 2.4,
+      "fitted_scale": 0.9999999823393647,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "D",
+      "panel": "Fig4/Fig4_D_PAPI_scatter.pdf",
+      "target_w": 3.25,
+      "target_h": 2.4,
+      "fitted_scale": 0.9999999823393647,
+      "orig_font": 8.0,
+      "px": null
+    },
+    {
+      "fig": "Figure4",
+      "letter": "E",
+      "panel": "Fig4/Fig4_E_model.pdf",
+      "target_w": 4.892222222222222,
+      "target_h": 2.9,
+      "fitted_scale": 0.9999999853843019,
+      "orig_font": 8.0,
+      "px": null
+    }
+  ],
+  "relocated": {
+    "Fig3/Fig3_G_quiescence_violin.pdf": "Supplementary Figure S6"
+  }
+}

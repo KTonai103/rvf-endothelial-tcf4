@@ -1,0 +1,378 @@
+cellbender:remove-background: Command:
+cellbender remove-background --input 4w_sample_raw_feature_bc_matrix.h5 --output /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised.h5 --expected-cells 5000 --total-droplets-included 15000 --fpr 0.01 --epochs 150
+cellbender:remove-background: CellBender 0.3.0
+cellbender:remove-background: (Workflow hash ae0ef710ef)
+cellbender:remove-background: 2025-02-25 16:13:50
+cellbender:remove-background: Running remove-background
+cellbender:remove-background: Loading data from 4w_sample_raw_feature_bc_matrix.h5
+cellbender:remove-background: CellRanger v3 format
+cellbender:remove-background: Features in dataset: 32344 Gene Expression
+cellbender:remove-background: Trimming features for inference.
+cellbender:remove-background: 16706 features have nonzero counts.
+cellbender:remove-background: Prior on counts for cells is 3313
+cellbender:remove-background: Prior on counts for empty droplets is 546
+cellbender:remove-background: Excluding 1495 features that are estimated to have <= 0.1 background counts in cells.
+cellbender:remove-background: Including 15211 features in the analysis.
+cellbender:remove-background: Trimming barcodes for inference.
+cellbender:remove-background: Excluding barcodes with counts below 273
+cellbender:remove-background: Using 5000 probable cell barcodes, plus an additional 10000 barcodes, and 58341 empty droplets.
+cellbender:remove-background: Largest surely-empty droplet has 536 UMI counts.
+cellbender:remove-background: Attempting to unpack tarball "ckpt.tar.gz" to /tmp/tmpyn0wezza
+cellbender:remove-background: Successfully unpacked tarball to /tmp/tmpyn0wezza
+/tmp/tmpyn0wezza/dcdd7750a1_random.pyro
+/tmp/tmpyn0wezza/dcdd7750a1_model.torch
+/tmp/tmpyn0wezza/dcdd7750a1_optim.torch
+/tmp/tmpyn0wezza/dcdd7750a1_optim.pyro
+/tmp/tmpyn0wezza/dcdd7750a1_params.pyro
+/tmp/tmpyn0wezza/dcdd7750a1_train.loaderstate
+/tmp/tmpyn0wezza/dcdd7750a1_test.loaderstate
+/tmp/tmpyn0wezza/dcdd7750a1_args.npy
+/tmp/tmpyn0wezza/posterior.h5
+cellbender:remove-background: Workflow hash does not match that of checkpoint.
+cellbender:remove-background: No checkpoint loaded.
+cellbender:remove-background: Running inference...
+cellbender:remove-background: [epoch 001]  average training loss: 4872.1946
+cellbender:remove-background: [epoch 002]  average training loss: 4462.8965  (60.3 seconds per epoch)
+cellbender:remove-background: Will checkpoint every 7 epochs
+cellbender:remove-background: [epoch 003]  average training loss: 4220.5117
+cellbender:remove-background: [epoch 004]  average training loss: 4044.3559
+cellbender:remove-background: [epoch 005]  average training loss: 3866.3962
+cellbender:remove-background: [epoch 005] average test loss: 3901.0844
+cellbender:remove-background: [epoch 006]  average training loss: 3839.1765
+cellbender:remove-background: [epoch 007]  average training loss: 3780.7430
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 008]  average training loss: 3765.6018
+cellbender:remove-background: [epoch 009]  average training loss: 3716.4086
+cellbender:remove-background: [epoch 010]  average training loss: 3662.0463
+cellbender:remove-background: [epoch 010] average test loss: 3604.1259
+cellbender:remove-background: [epoch 011]  average training loss: 3619.2693
+cellbender:remove-background: [epoch 012]  average training loss: 3604.0725
+cellbender:remove-background: [epoch 013]  average training loss: 3593.9731
+cellbender:remove-background: [epoch 014]  average training loss: 3580.8368
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 015]  average training loss: 3585.7214
+cellbender:remove-background: [epoch 015] average test loss: 3595.6908
+cellbender:remove-background: [epoch 016]  average training loss: 3582.1603
+cellbender:remove-background: [epoch 017]  average training loss: 3565.3007
+cellbender:remove-background: [epoch 018]  average training loss: 3563.3174
+cellbender:remove-background: [epoch 019]  average training loss: 3552.9272
+cellbender:remove-background: [epoch 020]  average training loss: 3547.3902
+cellbender:remove-background: [epoch 020] average test loss: 3527.7531
+cellbender:remove-background: [epoch 021]  average training loss: 3547.9444
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 022]  average training loss: 3549.0906
+cellbender:remove-background: [epoch 023]  average training loss: 3540.7989
+cellbender:remove-background: [epoch 024]  average training loss: 3551.0832
+cellbender:remove-background: [epoch 025]  average training loss: 3548.2958
+cellbender:remove-background: [epoch 025] average test loss: 3528.5452
+cellbender:remove-background: [epoch 026]  average training loss: 3549.4748
+cellbender:remove-background: [epoch 027]  average training loss: 3532.3069
+cellbender:remove-background: [epoch 028]  average training loss: 3541.1844
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 029]  average training loss: 3541.6377
+cellbender:remove-background: [epoch 030]  average training loss: 3552.1524
+cellbender:remove-background: [epoch 030] average test loss: 3610.7094
+cellbender:remove-background: [epoch 031]  average training loss: 3576.2621
+cellbender:remove-background: [epoch 032]  average training loss: 3572.0397
+cellbender:remove-background: [epoch 033]  average training loss: 3588.1202
+cellbender:remove-background: [epoch 034]  average training loss: 3586.3428
+cellbender:remove-background: [epoch 035]  average training loss: 3595.0954
+cellbender:remove-background: [epoch 035] average test loss: 3594.3182
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 036]  average training loss: 3599.0693
+cellbender:remove-background: [epoch 037]  average training loss: 3597.7816
+cellbender:remove-background: [epoch 038]  average training loss: 3598.2665
+cellbender:remove-background: [epoch 039]  average training loss: 3595.8198
+cellbender:remove-background: [epoch 040]  average training loss: 3600.6106
+cellbender:remove-background: [epoch 040] average test loss: 3628.8849
+cellbender:remove-background: [epoch 041]  average training loss: 3598.4231
+cellbender:remove-background: [epoch 042]  average training loss: 3596.9956
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 043]  average training loss: 3602.1236
+cellbender:remove-background: [epoch 044]  average training loss: 3606.0660
+cellbender:remove-background: [epoch 045]  average training loss: 3600.4326
+cellbender:remove-background: [epoch 045] average test loss: 3632.3643
+cellbender:remove-background: [epoch 046]  average training loss: 3605.3132
+cellbender:remove-background: [epoch 047]  average training loss: 3596.6731
+cellbender:remove-background: [epoch 048]  average training loss: 3602.3025
+cellbender:remove-background: [epoch 049]  average training loss: 3599.7621
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 050]  average training loss: 3604.3845
+cellbender:remove-background: [epoch 050] average test loss: 3606.8854
+cellbender:remove-background: [epoch 051]  average training loss: 3599.3630
+cellbender:remove-background: [epoch 052]  average training loss: 3597.9898
+cellbender:remove-background: [epoch 053]  average training loss: 3593.6073
+cellbender:remove-background: [epoch 054]  average training loss: 3592.5544
+cellbender:remove-background: [epoch 055]  average training loss: 3591.0840
+cellbender:remove-background: [epoch 055] average test loss: 3575.8714
+cellbender:remove-background: [epoch 056]  average training loss: 3594.0763
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 057]  average training loss: 3594.4853
+cellbender:remove-background: [epoch 058]  average training loss: 3596.7487
+cellbender:remove-background: [epoch 059]  average training loss: 3585.3847
+cellbender:remove-background: [epoch 060]  average training loss: 3582.2071
+cellbender:remove-background: [epoch 060] average test loss: 3565.9030
+cellbender:remove-background: [epoch 061]  average training loss: 3586.2250
+cellbender:remove-background: [epoch 062]  average training loss: 3592.3605
+cellbender:remove-background: [epoch 063]  average training loss: 3578.7150
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 064]  average training loss: 3585.6965
+cellbender:remove-background: [epoch 065]  average training loss: 3582.4035
+cellbender:remove-background: [epoch 065] average test loss: 3596.7405
+cellbender:remove-background: [epoch 066]  average training loss: 3585.4364
+cellbender:remove-background: [epoch 067]  average training loss: 3583.5657
+cellbender:remove-background: [epoch 068]  average training loss: 3585.2726
+cellbender:remove-background: [epoch 069]  average training loss: 3589.8857
+cellbender:remove-background: [epoch 070]  average training loss: 3585.5599
+cellbender:remove-background: [epoch 070] average test loss: 3599.5018
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 071]  average training loss: 3582.3756
+cellbender:remove-background: [epoch 072]  average training loss: 3590.0599
+cellbender:remove-background: [epoch 073]  average training loss: 3590.9104
+cellbender:remove-background: [epoch 074]  average training loss: 3582.6484
+cellbender:remove-background: [epoch 075]  average training loss: 3583.7059
+cellbender:remove-background: [epoch 075] average test loss: 3576.5749
+cellbender:remove-background: [epoch 076]  average training loss: 3580.8345
+cellbender:remove-background: [epoch 077]  average training loss: 3578.3183
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 078]  average training loss: 3588.9016
+cellbender:remove-background: [epoch 079]  average training loss: 3579.5338
+cellbender:remove-background: [epoch 080]  average training loss: 3581.6403
+cellbender:remove-background: [epoch 080] average test loss: 3589.3371
+cellbender:remove-background: [epoch 081]  average training loss: 3582.3418
+cellbender:remove-background: [epoch 082]  average training loss: 3579.6401
+cellbender:remove-background: [epoch 083]  average training loss: 3577.1814
+cellbender:remove-background: [epoch 084]  average training loss: 3582.2446
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 085]  average training loss: 3576.2389
+cellbender:remove-background: [epoch 085] average test loss: 3567.5207
+cellbender:remove-background: [epoch 086]  average training loss: 3573.9310
+cellbender:remove-background: [epoch 087]  average training loss: 3580.8948
+cellbender:remove-background: [epoch 088]  average training loss: 3573.4051
+cellbender:remove-background: [epoch 089]  average training loss: 3575.8197
+cellbender:remove-background: [epoch 090]  average training loss: 3575.7060
+cellbender:remove-background: [epoch 090] average test loss: 3576.2627
+cellbender:remove-background: [epoch 091]  average training loss: 3577.2488
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 092]  average training loss: 3566.5478
+cellbender:remove-background: [epoch 093]  average training loss: 3577.9566
+cellbender:remove-background: [epoch 094]  average training loss: 3573.1920
+cellbender:remove-background: [epoch 095]  average training loss: 3579.8369
+cellbender:remove-background: [epoch 095] average test loss: 3587.9564
+cellbender:remove-background: [epoch 096]  average training loss: 3579.9679
+cellbender:remove-background: [epoch 097]  average training loss: 3575.4058
+cellbender:remove-background: [epoch 098]  average training loss: 3573.3380
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 099]  average training loss: 3575.9087
+cellbender:remove-background: [epoch 100]  average training loss: 3582.9193
+cellbender:remove-background: [epoch 100] average test loss: 3584.9189
+cellbender:remove-background: [epoch 101]  average training loss: 3580.4656
+cellbender:remove-background: [epoch 102]  average training loss: 3581.9447
+cellbender:remove-background: [epoch 103]  average training loss: 3581.3694
+cellbender:remove-background: [epoch 104]  average training loss: 3578.9259
+cellbender:remove-background: [epoch 105]  average training loss: 3583.8431
+cellbender:remove-background: [epoch 105] average test loss: 3587.9386
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 106]  average training loss: 3580.3890
+cellbender:remove-background: [epoch 107]  average training loss: 3573.1604
+cellbender:remove-background: [epoch 108]  average training loss: 3579.5240
+cellbender:remove-background: [epoch 109]  average training loss: 3576.6609
+cellbender:remove-background: [epoch 110]  average training loss: 3580.4291
+cellbender:remove-background: [epoch 110] average test loss: 3577.8881
+cellbender:remove-background: [epoch 111]  average training loss: 3572.3186
+cellbender:remove-background: [epoch 112]  average training loss: 3581.3327
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 113]  average training loss: 3580.8195
+cellbender:remove-background: [epoch 114]  average training loss: 3569.4459
+cellbender:remove-background: [epoch 115]  average training loss: 3568.4203
+cellbender:remove-background: [epoch 115] average test loss: 3574.0750
+cellbender:remove-background: [epoch 116]  average training loss: 3571.5396
+cellbender:remove-background: [epoch 117]  average training loss: 3575.1254
+cellbender:remove-background: [epoch 118]  average training loss: 3574.8058
+cellbender:remove-background: [epoch 119]  average training loss: 3569.4270
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 120]  average training loss: 3582.9294
+cellbender:remove-background: [epoch 120] average test loss: 3571.9334
+cellbender:remove-background: [epoch 121]  average training loss: 3574.3571
+cellbender:remove-background: [epoch 122]  average training loss: 3575.9251
+cellbender:remove-background: [epoch 123]  average training loss: 3566.5431
+cellbender:remove-background: [epoch 124]  average training loss: 3573.2057
+cellbender:remove-background: [epoch 125]  average training loss: 3582.1301
+cellbender:remove-background: [epoch 125] average test loss: 3592.1608
+cellbender:remove-background: [epoch 126]  average training loss: 3573.1559
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 127]  average training loss: 3574.8163
+cellbender:remove-background: [epoch 128]  average training loss: 3571.8923
+cellbender:remove-background: [epoch 129]  average training loss: 3572.3378
+cellbender:remove-background: [epoch 130]  average training loss: 3578.1223
+cellbender:remove-background: [epoch 130] average test loss: 3582.0746
+cellbender:remove-background: [epoch 131]  average training loss: 3572.5814
+cellbender:remove-background: [epoch 132]  average training loss: 3568.9195
+cellbender:remove-background: [epoch 133]  average training loss: 3568.8776
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 134]  average training loss: 3574.6220
+cellbender:remove-background: [epoch 135]  average training loss: 3573.7656
+cellbender:remove-background: [epoch 135] average test loss: 3597.7822
+cellbender:remove-background: [epoch 136]  average training loss: 3571.5054
+cellbender:remove-background: [epoch 137]  average training loss: 3578.4283
+cellbender:remove-background: [epoch 138]  average training loss: 3565.3610
+cellbender:remove-background: [epoch 139]  average training loss: 3565.4323
+cellbender:remove-background: [epoch 140]  average training loss: 3567.4025
+cellbender:remove-background: [epoch 140] average test loss: 3600.1006
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 141]  average training loss: 3568.5468
+cellbender:remove-background: [epoch 142]  average training loss: 3572.1000
+cellbender:remove-background: [epoch 143]  average training loss: 3574.9898
+cellbender:remove-background: [epoch 144]  average training loss: 3572.7395
+cellbender:remove-background: [epoch 145]  average training loss: 3572.0106
+cellbender:remove-background: [epoch 145] average test loss: 3601.4801
+cellbender:remove-background: [epoch 146]  average training loss: 3569.2945
+cellbender:remove-background: [epoch 147]  average training loss: 3576.4133
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: [epoch 148]  average training loss: 3572.0412
+cellbender:remove-background: [epoch 149]  average training loss: 3573.9669
+cellbender:remove-background: [epoch 150]  average training loss: 3575.7741
+cellbender:remove-background: [epoch 150] average test loss: 3592.1073
+cellbender:remove-background: Saving a checkpoint...
+cellbender:remove-background: Saved checkpoint as /path/to/server_home/cellbender/pre_h5/my_data_mouse/raw_data/ckpt.tar.gz
+cellbender:remove-background: 2025-02-25 18:55:54
+cellbender:remove-background: Inference procedure complete.
+cellbender:remove-background: Attempting to unpack tarball "ckpt.tar.gz" to /tmp/tmpizzlfhfz
+cellbender:remove-background: Successfully unpacked tarball to /tmp/tmpizzlfhfz
+/tmp/tmpizzlfhfz/ae0ef710ef_random.pyro
+/tmp/tmpizzlfhfz/ae0ef710ef_model.torch
+/tmp/tmpizzlfhfz/ae0ef710ef_optim.torch
+/tmp/tmpizzlfhfz/ae0ef710ef_optim.pyro
+/tmp/tmpizzlfhfz/ae0ef710ef_params.pyro
+/tmp/tmpizzlfhfz/ae0ef710ef_train.loaderstate
+/tmp/tmpizzlfhfz/ae0ef710ef_test.loaderstate
+/tmp/tmpizzlfhfz/ae0ef710ef_args.npy
+cellbender:remove-background: Posterior not currently included in checkpoint.
+cellbender:remove-background: Computing posterior noise count probabilities in mini-batches.
+cellbender:remove-background: Working on chunk (1/71)
+cellbender:remove-background:     [0.17 mins per chunk]
+cellbender:remove-background: Working on chunk (2/71)
+cellbender:remove-background: Working on chunk (3/71)
+cellbender:remove-background: Working on chunk (4/71)
+cellbender:remove-background: Working on chunk (5/71)
+cellbender:remove-background: Working on chunk (6/71)
+cellbender:remove-background: Working on chunk (7/71)
+cellbender:remove-background: Working on chunk (8/71)
+cellbender:remove-background: Working on chunk (9/71)
+cellbender:remove-background: Working on chunk (10/71)
+cellbender:remove-background: Working on chunk (11/71)
+cellbender:remove-background: Working on chunk (12/71)
+cellbender:remove-background: Working on chunk (13/71)
+cellbender:remove-background: Working on chunk (14/71)
+cellbender:remove-background: Working on chunk (15/71)
+cellbender:remove-background: Working on chunk (16/71)
+cellbender:remove-background: Working on chunk (17/71)
+cellbender:remove-background: Working on chunk (18/71)
+cellbender:remove-background: Working on chunk (19/71)
+cellbender:remove-background: Working on chunk (20/71)
+cellbender:remove-background: Working on chunk (21/71)
+cellbender:remove-background: Working on chunk (22/71)
+cellbender:remove-background: Working on chunk (23/71)
+cellbender:remove-background: Working on chunk (24/71)
+cellbender:remove-background: Working on chunk (25/71)
+cellbender:remove-background: Working on chunk (26/71)
+cellbender:remove-background: Working on chunk (27/71)
+cellbender:remove-background: Working on chunk (28/71)
+cellbender:remove-background: Working on chunk (29/71)
+cellbender:remove-background: Working on chunk (30/71)
+cellbender:remove-background: Working on chunk (31/71)
+cellbender:remove-background: Working on chunk (32/71)
+cellbender:remove-background: Working on chunk (33/71)
+cellbender:remove-background: Working on chunk (34/71)
+cellbender:remove-background: Working on chunk (35/71)
+cellbender:remove-background: Working on chunk (36/71)
+cellbender:remove-background: Working on chunk (37/71)
+cellbender:remove-background: Working on chunk (38/71)
+cellbender:remove-background: Working on chunk (39/71)
+cellbender:remove-background: Working on chunk (40/71)
+cellbender:remove-background: Working on chunk (41/71)
+cellbender:remove-background: Working on chunk (42/71)
+cellbender:remove-background: Working on chunk (43/71)
+cellbender:remove-background: Working on chunk (44/71)
+cellbender:remove-background: Working on chunk (45/71)
+cellbender:remove-background: Working on chunk (46/71)
+cellbender:remove-background: Working on chunk (47/71)
+cellbender:remove-background: Working on chunk (48/71)
+cellbender:remove-background: Working on chunk (49/71)
+cellbender:remove-background: Working on chunk (50/71)
+cellbender:remove-background: Working on chunk (51/71)
+cellbender:remove-background: Working on chunk (52/71)
+cellbender:remove-background: Working on chunk (53/71)
+cellbender:remove-background: Working on chunk (54/71)
+cellbender:remove-background: Working on chunk (55/71)
+cellbender:remove-background: Working on chunk (56/71)
+cellbender:remove-background: Working on chunk (57/71)
+cellbender:remove-background: Working on chunk (58/71)
+cellbender:remove-background: Working on chunk (59/71)
+cellbender:remove-background: Working on chunk (60/71)
+cellbender:remove-background: Working on chunk (61/71)
+cellbender:remove-background: Working on chunk (62/71)
+cellbender:remove-background: Working on chunk (63/71)
+cellbender:remove-background: Working on chunk (64/71)
+cellbender:remove-background: Working on chunk (65/71)
+cellbender:remove-background: Working on chunk (66/71)
+cellbender:remove-background: Working on chunk (67/71)
+cellbender:remove-background: Working on chunk (68/71)
+cellbender:remove-background: Working on chunk (69/71)
+cellbender:remove-background: Working on chunk (70/71)
+cellbender:remove-background: Working on chunk (71/71)
+cellbender:remove-background: Writing full posterior to /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised_posterior.h5
+cellbender:remove-background: Succeeded in writing posterior to file /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised_posterior.h5
+cellbender:remove-background: Added posterior object to checkpoint file.
+cellbender:remove-background: 2025-02-25 19:08:25
+
+cellbender:remove-background: Saved summary plots as /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised.pdf
+cellbender:remove-background: Saved cell barcodes in /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised_cell_barcodes.csv
+cellbender:remove-background: Computing target noise counts per gene for MCKP estimator
+cellbender:remove-background: Using MCKP noise targets computed for FPR 0.01
+cellbender:remove-background: Computing denoised counts using mckp estimator
+cellbender:remove-background: Working on chunk (1/6)
+cellbender:remove-background:     [0.69 mins per chunk]
+cellbender:remove-background: Working on chunk (2/6)
+cellbender:remove-background: Working on chunk (3/6)
+cellbender:remove-background: Working on chunk (4/6)
+cellbender:remove-background: Working on chunk (5/6)
+cellbender:remove-background: Working on chunk (6/6)
+cellbender:remove-background: 2025-02-25 19:12:44 Total MCKP estimation time = 248.34 sec
+cellbender:remove-background: Succeeded in writing CellRanger format output to file /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised.h5
+cellbender:remove-background: Succeeded in writing CellRanger format output to file /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised_filtered.h5
+cellbender:remove-background: Saved output metrics as /path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised_metrics.csv
+cellbender:remove-background: Unable to create report.
+cellbender:remove-background: Traceback (most recent call last):
+  File "/path/to/server_home/.pyenv/versions/3.7.12/envs/cellbender-env/lib/python3.7/site-packages/cellbender/remove_background/run.py", line 351, in compute_output_denoised_counts_reports_metrics
+    output=html_report_file,
+  File "/path/to/server_home/.pyenv/versions/3.7.12/envs/cellbender-env/lib/python3.7/site-packages/cellbender/remove_background/report.py", line 82, in run_notebook_make_html
+    title=('CellBender: ' + os.path.basename(output).replace('_report.html', '')),
+  File "/path/to/server_home/.pyenv/versions/3.7.12/envs/cellbender-env/lib/python3.7/site-packages/cellbender/remove_background/report.py", line 59, in _postprocess_html
+    with open(file, mode='r') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/path/to/server_home/cellbender/pre_h5/my_data_mouse/clean_data/4w_sample_raw_feature_bc_matrix_denoised_report.html'
+
+cellbender:remove-background: Completed remove-background.
+cellbender:remove-background: 2025-02-25 19:12:49
+

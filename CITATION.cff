@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Analysis code: Single-cell transcriptomics identifies TCF4 as a candidate regulator of the endothelial response in right ventricular failure"
+version: 1.0.0
+date-released: 2026-11-30
+license: MIT
+repository-code: "https://github.com/KTonai103/rvf-endothelial-tcf4"
+authors:
+  - family-names: "Tonai"
+    given-names: "Kohei"
+  - family-names: "Takahashi"
+    given-names: "Yusuke"
+  - family-names: "Otani"
+    given-names: "Kentaro"
+  - family-names: "Qaqorh"
+    given-names: "Tasneem"
+  - family-names: "Sameshima"
+    given-names: "Kohei"
+  - family-names: "Yazawa"
+    given-names: "Issei"
+  - family-names: "Nishida"
+    given-names: "Yuya"
+  - family-names: "Ikeda"
+    given-names: "Yoshihiko"
+  - family-names: "Miyagawa"
+    given-names: "Shigeru"
+  - family-names: "Shintani"
+    given-names: "Yasunori"
+  - family-names: "Fukushima"
+    given-names: "Satsuki"
