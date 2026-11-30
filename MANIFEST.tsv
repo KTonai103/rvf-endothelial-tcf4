@@ -27,7 +27,8 @@ release_path	role	figure_or_table
 03_downstream/B9b_pi1_donor_jackknife_2026-07-12.py	leave-one-donor-out pi1; additional check, not used in the manuscript	-
 03_downstream/make_Fig2CE_consensus_Human.py	human consensus TCF4(+) AUCell: cell-level Cohen d, exact Mann-Whitney U on patient means, Cliff delta and Hedges g	Fig. 2C, 2E; Expanded Methods S2.11
 03_downstream/make_Fig3B_GSEA_KD1_KD2.py	preranked GSEA of the human TCF4(+) regulon in KD1 and KD2 (NES, P)	Fig. 3B
-03_downstream/fig0_regulon_GOBP_ORA.py	GO:BP over-representation of the human TCF4(+) regulon (gseapy 1.2.1; see README)	Fig. 3C; Expanded Methods S2.7
+03_downstream/regulon_GOBP_ORA.py	GO:BP over-representation of the human TCF4(+) regulon (42 targets; background = genes detected in >= 3 human Vascular ECs; gseapy enrich, GO_Biological_Process_2025)	Fig. 3C; Expanded Methods S2.7
+03_downstream/fig0_regulon_GOBP_ORA.py	GO:BP term table and bar plot from the over-representation results of regulon_GOBP_ORA.py	Fig. 3C; Expanded Methods S2.7
 03_downstream/recompute_4axis_GSEA_2026-09-23.py	four-axis preranked GSEA of the four ORA terms and the quiescence terms	Fig. 3D; Suppl. Fig. S6E; Expanded Methods S2.7
 03_downstream/make_Fig3D_module_142.py	CausalCore (142 genes) module scores and cell-level Cohen d per dataset	Fig. 3F
 03_downstream/make_Supp_S6_quiescence_panels.py	scores of the two EC-quiescence GO:BP terms; caches the per-cell scores read by P1e	Suppl. Fig. S6A-D; Suppl. Table S5A
@@ -52,7 +53,7 @@ environment/scenic.yml	conda environment, pySCENIC	Expanded Methods S2.10
 environment/tcf4_bulk_2025Jan.yml	conda environment, bulk RNA-seq	Expanded Methods S2.10
 environment/cellbender_pip_freeze.txt	package record, CellBender environment	Expanded Methods S2.10
 environment/R_sessionInfo_qPCR.txt	R session record of the qPCR statistics	Expanded Methods S2.10
-environment/pip_additional.txt	pip packages of the steps run outside the conda files (decoupler, PyDESeq2 0.5.4, gseapy 1.2.1, CellTypist; see README)	Expanded Methods S2.10
+environment/pip_additional.txt	pip packages of the steps run outside the conda files (decoupler, PyDESeq2 0.5.4, CellTypist; gseapy 1.2.1 used originally for Fig. 3C; see README)	Expanded Methods S2.10
 cellbender_logs/PAB_Sham_cellbender.log	CellBender 0.3.0 log (version and full command line)	Expanded Methods S2.1b
 cellbender_logs/PAB_1W_cellbender.log	CellBender 0.3.0 log (version and full command line)	Expanded Methods S2.1b
 cellbender_logs/PAB_2W_cellbender.log	CellBender 0.3.0 log (version and full command line)	Expanded Methods S2.1b

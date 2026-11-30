@@ -3,9 +3,9 @@
 background-corrected (universe = genes detected in Flex Vascular EC): term table and bar plot
 (Figure 3C; Expanded Methods S2.7).
 
-Reads the over-representation results (regulon_ORA_results.csv), keeps the GO:BP rows (one per
-term), sorts them by adjusted P and writes fig0_regulon_GOBP_ORA.csv; plots -log10(FDR) for the
-top 12 terms (Figure 3C shows the top eight) as fig0_regulon_GOBP_ORA.{png,pdf}. The four terms
+Reads the over-representation results (regulon_ORA_results.csv, written by regulon_GOBP_ORA.py in
+the same folder), keeps the GO:BP rows (one per term), sorts them by adjusted P and writes
+fig0_regulon_GOBP_ORA.csv; plots -log10(FDR) for the top 12 terms (Figure 3C shows the top eight) as fig0_regulon_GOBP_ORA.{png,pdf}. The four terms
 with FDR < 0.05 (CARRY) are highlighted: they are the terms tested by the four-axis GSEA of
 Figure 3D (recompute_4axis_GSEA_2026-09-23.py)."""
 import os, re, warnings, numpy as np, pandas as pd
@@ -16,9 +16,9 @@ warnings.filterwarnings("ignore")
 for fp in ["/System/Library/Fonts/Hiragino Sans GB.ttc","/Library/Fonts/Arial Unicode.ttf"]:
     if os.path.exists(fp): plt.rcParams["font.family"]=fm.FontProperties(fname=fp).get_name(); break
 plt.rcParams["axes.unicode_minus"]=False
-PKG="/path/to/coauthor_workdir/Vascular_EC_Package_2026-06-20"
-SRC=f"{PKG}/1_Result/10_Pseudobulk_GSEA_RvsP/regulon_ORA_results.csv"
-OUT=f"{PKG}/1_Result/11_最終版"   # output folder (the Japanese folder name means "final version")
+ROOT=os.environ.get("PROJECT_ROOT","/path/to/RVFailure_scRNA_TCF4")
+OUT=f"{ROOT}/reconstruction/results_regulon_ORA"   # output folder of regulon_GOBP_ORA.py
+SRC=f"{OUT}/regulon_ORA_results.csv"
 # the 4 terms with FDR<0.05 (Figure 3C), tested by the four-axis GSEA of Figure 3D
 CARRY={"Negative Regulation of Endothelial Cell Proliferation (GO:0001937)",
        "Negative Regulation of Endothelial Cell Migration (GO:0010596)",

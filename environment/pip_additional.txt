@@ -6,4 +6,4 @@
 decoupler==2.1.1    # 03_downstream/Nb12_CellType_Screening.py: pseudobulk aggregation (dc.pp.pseudobulk, dc.pp.filter_by_expr)
 pydeseq2==0.5.4     # 03_downstream/Nb12_CellType_Screening.py: per-cell-type DE
 celltypist==1.7.1   # 01_qc_integration/Nb03_CellType_Annotation.ipynb: loads a reference model for inspection only
-gseapy==1.2.1       # GO:BP over-representation of the TCF4(+) regulon (Figure 3C; gseapy.enrich, run separately, see README)
+gseapy==1.2.1       # 03_downstream/regulon_GOBP_ORA.py (Figure 3C): first run with this version; gseapy 1.1.12 gives the same numbers

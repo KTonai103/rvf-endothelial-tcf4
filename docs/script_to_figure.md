@@ -26,7 +26,8 @@ or assemble figures and tables are not included in this release.
 | Fig. 3B, 3D-E | `bulk_RNAseq/KD_PyDESeq2.py` | knockdown count filtering and PyDESeq2 (KD1 and KD2 vs siCtrl); reproduces the deposited DE tables |
 | Fig. 3B-C | `02_pyscenic/definitive_human/Nb05_pySCENIC_human.py` | definitive human pySCENIC reconstruction (315 regulons; TCF4(+) regulon, 43 genes) |
 | Fig. 3B-C | `02_pyscenic/pyscenic_common.py` | shared pySCENIC functions (scikit-learn GRNBoost2 without Dask, cisTarget pruning, AUCell) |
-| Fig. 3C | `03_downstream/fig0_regulon_GOBP_ORA.py` | GO:BP over-representation of the human TCF4(+) regulon (gseapy 1.2.1; see README) |
+| Fig. 3C | `03_downstream/fig0_regulon_GOBP_ORA.py` | GO:BP term table and bar plot from the over-representation results of regulon_GOBP_ORA.py |
+| Fig. 3C | `03_downstream/regulon_GOBP_ORA.py` | GO:BP over-representation of the human TCF4(+) regulon (42 targets; background = genes detected in >= 3 human Vascular ECs; gseapy enrich, GO_Biological_Process_2025) |
 | Fig. 3D | `03_downstream/recompute_4axis_GSEA_2026-09-23.py` | four-axis preranked GSEA of the four ORA terms and the quiescence terms |
 | Fig. 3E-F | `bulk_RNAseq/build_causalcore_142_canonical.py` | CausalCore = KD1 down AND KD2 down (142 genes) and its module score |
 | Fig. 3F | `03_downstream/make_Fig3D_module_142.py` | CausalCore (142 genes) module scores and cell-level Cohen d per dataset |
@@ -87,8 +88,9 @@ or assemble figures and tables are not included in this release.
 | Expanded Methods S2.6 | `03_downstream/A1_Pi1_Bootstrap_CI.py` | Storey's pi1 per cell type with 95% bootstrap CIs |
 | Expanded Methods S2.6 | `03_downstream/Nb12_CellType_Screening.py` | disease-vs-control DE per cell type and Storey's pi1 |
 | Expanded Methods S2.6 | `03_downstream/Nb12b_PAB_vs_TAC_CellType_DE.py` | PAB-versus-TAC pseudobulk DE per cell type (DEG counts) |
-| Expanded Methods S2.7 | `03_downstream/fig0_regulon_GOBP_ORA.py` | GO:BP over-representation of the human TCF4(+) regulon (gseapy 1.2.1; see README) |
+| Expanded Methods S2.7 | `03_downstream/fig0_regulon_GOBP_ORA.py` | GO:BP term table and bar plot from the over-representation results of regulon_GOBP_ORA.py |
 | Expanded Methods S2.7 | `03_downstream/recompute_4axis_GSEA_2026-09-23.py` | four-axis preranked GSEA of the four ORA terms and the quiescence terms |
+| Expanded Methods S2.7 | `03_downstream/regulon_GOBP_ORA.py` | GO:BP over-representation of the human TCF4(+) regulon (42 targets; background = genes detected in >= 3 human Vascular ECs; gseapy enrich, GO_Biological_Process_2025) |
 | Expanded Methods S2.7 | `bulk_RNAseq/KD_PyDESeq2.py` | knockdown count filtering and PyDESeq2 (KD1 and KD2 vs siCtrl); reproduces the deposited DE tables |
 | Expanded Methods S2.7 | `bulk_RNAseq/xian_concordance_v6.py` | external concordance in GSE242102 (HUVEC TCF4 shRNA knockdown) |
 | Expanded Methods S2.7c | `PCR/TCF4_KD_qPCR_ddCq.R` | HUVEC TCF4 knockdown efficiency (2^-ddCq; ANOVA and Dunnett) |
